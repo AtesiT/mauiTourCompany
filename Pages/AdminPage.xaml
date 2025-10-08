@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mauiTourCompany.Pages.AdminPage"
+             Title="Панель администратора">
+
+    <Grid RowDefinitions="Auto,Auto,*" Padding="10">
+
+        <!-- Шапка -->
+        <Frame Grid.Row="0" BackgroundColor="#673AB7" CornerRadius="10" Padding="15" Margin="0,0,0,10">
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Панель администратора" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="White"/>
+                    <Label x:Name="AdminNameLabel" 
+                           FontSize="14" 
+                           TextColor="White"
+                           Opacity="0.9"/>
+                </VerticalStackLayout>
+                <Button Grid.Column="1" 
+                        Text="Выход"
+                        Clicked="OnLogoutClicked"
+                        BackgroundColor="#F44336"
+                        TextColor="White"
+                        CornerRadius="5"
+                        WidthRequest="100"/>
+            </Grid>
+        </Frame>
+
+        <!-- Меню -->
+        <Grid Grid.Row="1" ColumnDefinitions="*,*,*" ColumnSpacing="10" Margin="0,0,0,10">
+            <Button Grid.Column="0" 
+                    x:Name="LogsButton"
+                    Text="📋 Логи"
+                    Clicked="OnShowLogsClicked"
+                    BackgroundColor="#673AB7"
+                    TextColor="White"
+                    CornerRadius="5"/>
+            <Button Grid.Column="1" 
+                    x:Name="UsersButton"
+                    Text="👥 Пользователи"
+                    Clicked="OnShowUsersClicked"
+                    BackgroundColor="#757575"
+                    TextColor="White"
+                    CornerRadius="5"/>
+            <Button Grid.Column="2" 
+                    x:Name="ToursButton"
+                    Text="🌍 Туры"
+                    Clicked="OnShowToursClicked"
+                    BackgroundColor="#757575"
+                    TextColor="White"
+                    CornerRadius="5"/>
+        </Grid>
+
+        <!-- Контент -->
+        <ScrollView Grid.Row="2">
+            <VerticalStackLayout x:Name="ContentLayout">
+
+                <!-- Логи -->
+                <VerticalStackLayout x:Name="LogsLayout" IsVisible="True">
+                    <CollectionView x:Name="LogsCollectionView">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame Margin="5" Padding="15" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                                    <VerticalStackLayout Spacing="5">
+                                        <Label Text="{Binding Action}" 
+                                               FontSize="16" 
+                                               FontAttributes="Bold"
+                                               TextColor="#673AB7"/>
+                                        <Label Text="{Binding UserName}" 
+                                               FontSize="14" 
+                                               TextColor="#666"/>
+                                        <Label Text="{Binding Details}" 
+                                               FontSize="13" 
+                                               TextColor="#333"/>
+                                        <Label Text="{Binding LogDate, StringFormat='{0:dd.MM.yyyy HH:mm:ss}'}" 
+                                               FontSize="12" 
+                                               TextColor="#999"/>
+                                    </VerticalStackLayout>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+
+                <!-- Пользователи -->
+                <VerticalStackLayout x:Name="UsersLayout" IsVisible="False">
+                    <CollectionView x:Name="UsersCollectionView">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame Margin="5" Padding="15" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                                    <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="*,Auto">
+                                        <Label Grid.Row="0" Grid.Column="0"
+                                               Text="{Binding FullName}" 
+                                               FontSize="16" 
+                                               FontAttributes="Bold"
+                                               TextColor="#673AB7"/>
+
+                                        <Label Grid.Row="1" Grid.Column="0"
+                                               Text="{Binding Email}" 
+                                               FontSize="14" 
+                                               TextColor="#666"/>
+
+                                        <Label Grid.Row="2" Grid.Column="0"
+                                               Text="{Binding Phone}" 
+                                               FontSize="14" 
+                                               TextColor="#666"/>
+
+                                        <Label Grid.Row="3" Grid.Column="0"
+                                                Text="{Binding RoleName}"
+                                                FontSize="14"
+                                                FontAttributes="Bold"
+                                                TextColor="#FF9800"/>
+                                        <Label Grid.Row="4" Grid.Column="0"
+                                           Text="{Binding CreatedAt, StringFormat='Зарегистрирован: {0:dd.MM.yyyy}'}" 
+                                           FontSize="12" 
+                                           TextColor="#999"/>
+
+                                        <VerticalStackLayout Grid.Row="0" Grid.RowSpan="5" Grid.Column="1" Spacing="5">
+                                            <Button Text="Заблокировать"
+                                                Clicked="OnBlockUserClicked"
+                                                CommandParameter="{Binding .}"
+                                                BackgroundColor="#F44336"
+                                                TextColor="White"
+                                                CornerRadius="5"
+                                                FontSize="12"
+                                                IsVisible="{Binding IsBlocked, Converter={StaticResource InverseBoolConverter}}"/>
+
+                                            <Button Text="Разблокировать"
+                                                Clicked="OnUnblockUserClicked"
+                                                CommandParameter="{Binding .}"
+                                                BackgroundColor="#4CAF50"
+                                                TextColor="White"
+                                                CornerRadius="5"
+                                                FontSize="12"
+                                                IsVisible="{Binding IsBlocked}"/>
+
+                                            <Button Text="Сотрудник"
+                                                Clicked="OnSetEmployeeClicked"
+                                                CommandParameter="{Binding .}"
+                                                BackgroundColor="#2196F3"
+                                                TextColor="White"
+                                                CornerRadius="5"
+                                                FontSize="12"/>
+
+                                            <Button Text="Заявки"
+                                                Clicked="OnShowUserOrdersClicked"
+                                                CommandParameter="{Binding .}"
+                                                BackgroundColor="#FF9800"
+                                                TextColor="White"
+                                                CornerRadius="5"
+                                                FontSize="12"/>
+                                        </VerticalStackLayout>
+                                    </Grid>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+
+                <!-- Туры -->
+                <VerticalStackLayout x:Name="ToursLayout" IsVisible="False">
+
+                    <!-- Подменю туров -->
+                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="5" Margin="0,0,0,10">
+                        <Button Grid.Column="0" 
+                            x:Name="ActiveToursButton"
+                            Text="Доступные"
+                            Clicked="OnShowActiveToursClicked"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White"
+                            CornerRadius="5"
+                            FontSize="12"/>
+                        <Button Grid.Column="1" 
+                            x:Name="PurchasedToursButton"
+                            Text="Купленные"
+                            Clicked="OnShowPurchasedToursClicked"
+                            BackgroundColor="#757575"
+                            TextColor="White"
+                            CornerRadius="5"
+                            FontSize="12"/>
+                        <Button Grid.Column="2" 
+                            x:Name="ArchivedToursButton"
+                            Text="Архив"
+                            Clicked="OnShowArchivedToursClicked"
+                            BackgroundColor="#757575"
+                            TextColor="White"
+                            CornerRadius="5"
+                            FontSize="12"/>
+                    </Grid>
+
+                    <!-- Список туров -->
+                    <CollectionView x:Name="AdminToursCollectionView">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame Margin="5" Padding="15" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                                    <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="*,Auto">
+
+                                        <Label Grid.Row="0" Grid.ColumnSpan="2"
+                                           Text="{Binding TourName}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#673AB7"/>
+
+                                        <Label Grid.Row="1" Grid.ColumnSpan="2"
+                                           Text="{Binding Description}" 
+                                           FontSize="14" 
+                                           TextColor="#666"
+                                           Margin="0,5"/>
+
+                                        <Label Grid.Row="2" Grid.Column="0"
+                                           Text="{Binding Route, StringFormat='📍 Маршрут: {0}'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                        <Label Grid.Row="3" Grid.Column="0"
+                                           Text="{Binding DurationDays, StringFormat='⏱ Длительность: {0} дней'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                        <Label Grid.Row="4" Grid.Column="0"
+                                           Text="{Binding StartDate, StringFormat='📅 Начало: {0:dd.MM.yyyy}'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                        <Label Grid.Row="5" Grid.Column="0"
+                                           Text="{Binding EndDate, StringFormat='📅 Окончание: {0:dd.MM.yyyy}'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                        <Label Grid.Row="6" Grid.Column="0"
+                                           Text="{Binding Price, StringFormat='💰 Цена: {0:N2} ₽'}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#4CAF50"
+                                           Margin="0,10,0,0"/>
+
+                                        <VerticalStackLayout Grid.Row="6" Grid.Column="1" Spacing="5">
+                                            <Button Text="Редактировать"
+                                                Clicked="OnEditTourClicked"
+                                                CommandParameter="{Binding .}"
+                                                BackgroundColor="#2196F3"
+                                                TextColor="White"
+                                                CornerRadius="5"
+                                                FontSize="12"
+                                                WidthRequest="130"/>
+
+                                            <Button Text="Удалить"
+                                                Clicked="OnDeleteTourClicked"
+                                                CommandParameter="{Binding .}"
+                                                BackgroundColor="#F44336"
+                                                TextColor="White"
+                                                CornerRadius="5"
+                                                FontSize="12"
+                                                WidthRequest="130"/>
+                                        </VerticalStackLayout>
+                                    </Grid>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

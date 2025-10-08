@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mauiTourCompany.Pages.EditTourPage"
+             Title="Редактирование тура">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Frame BackgroundColor="White" CornerRadius="10" HasShadow="True" Padding="20">
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Редактирование тура" 
+                           FontSize="22" 
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"
+                           TextColor="#2196F3"/>
+
+                    <Label Text="Название тура:" FontSize="14" TextColor="#333"/>
+                    <Entry x:Name="TourNameEntry" 
+                           BackgroundColor="#F0F0F0"
+                           TextColor="#333"/>
+
+                    <Label Text="Описание:" FontSize="14" TextColor="#333"/>
+                    <Editor x:Name="DescriptionEditor" 
+                            HeightRequest="100"
+                            BackgroundColor="#F0F0F0"
+                            TextColor="#333"/>
+
+                    <Label Text="Маршрут:" FontSize="14" TextColor="#333"/>
+                    <Entry x:Name="RouteEntry" 
+                           BackgroundColor="#F0F0F0"
+                           TextColor="#333"/>
+
+                    <Label Text="Длительность (дней):" FontSize="14" TextColor="#333"/>
+                    <Entry x:Name="DurationEntry" 
+                           Keyboard="Numeric"
+                           BackgroundColor="#F0F0F0"
+                           TextColor="#333"/>
+
+                    <Label Text="Цена (₽):" FontSize="14" TextColor="#333"/>
+                    <Entry x:Name="PriceEntry" 
+                           Keyboard="Numeric"
+                           BackgroundColor="#F0F0F0"
+                           TextColor="#333"/>
+
+                    <Label Text="Дата начала:" FontSize="14" TextColor="#333"/>
+                    <DatePicker x:Name="StartDatePicker" 
+                                Format="dd.MM.yyyy"
+                                BackgroundColor="#F0F0F0"
+                                TextColor="#333"/>
+
+                    <Label Text="Дата окончания:" FontSize="14" TextColor="#333"/>
+                    <DatePicker x:Name="EndDatePicker" 
+                                Format="dd.MM.yyyy"
+                                BackgroundColor="#F0F0F0"
+                                TextColor="#333"/>
+
+                    <Button Text="Сохранить изменения" 
+                            Clicked="OnSaveClicked"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White"
+                            CornerRadius="5"
+                            HeightRequest="50"
+                            Margin="0,20,0,0"/>
+
+                    <Button Text="Отмена" 
+                            Clicked="OnCancelClicked"
+                            BackgroundColor="#757575"
+                            TextColor="White"
+                            CornerRadius="5"
+                            HeightRequest="50"/>
+
+                    <Label x:Name="ErrorLabel" 
+                           TextColor="Red" 
+                           IsVisible="False"
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

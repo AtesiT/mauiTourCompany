@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mauiTourCompany.Pages.EmployeePage"
+             Title="Панель сотрудника">
+
+    <Grid RowDefinitions="Auto,*" Padding="10">
+
+        <Frame Grid.Row="0" BackgroundColor="#FF9800" CornerRadius="10" Padding="15" Margin="0,0,0,10">
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Панель сотрудника" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="White"/>
+                    <Label x:Name="EmployeeNameLabel" 
+                           FontSize="14" 
+                           TextColor="White"
+                           Opacity="0.9"/>
+                </VerticalStackLayout>
+                <Button Grid.Column="1" 
+                        Text="Выход"
+                        Clicked="OnLogoutClicked"
+                        BackgroundColor="#F44336"
+                        TextColor="White"
+                        CornerRadius="5"
+                        WidthRequest="100"/>
+            </Grid>
+        </Frame>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="15">
+
+                <Button Text="➕ Создать новый тур"
+                        Clicked="OnCreateTourClicked"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"
+                        CornerRadius="10"
+                        HeightRequest="60"
+                        FontSize="18"
+                        FontAttributes="Bold"/>
+
+                <Label Text="Все туры" 
+                       FontSize="18" 
+                       FontAttributes="Bold"
+                       TextColor="#333"
+                       Margin="0,10,0,5"/>
+
+                <CollectionView x:Name="ToursCollectionView">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="5" Padding="15" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                                <VerticalStackLayout Spacing="8">
+
+                                    <Label Text="{Binding TourName}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#FF9800"/>
+
+                                    <Label Text="{Binding Description}" 
+                                           FontSize="14" 
+                                           TextColor="#666"
+                                           LineBreakMode="WordWrap"/>
+
+                                    <Label Text="{Binding Route, StringFormat='📍 Маршрут: {0}'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                    <Label Text="{Binding DurationDays, StringFormat='⏱ Длительность: {0} дней'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                    <Label Text="{Binding StartDate, StringFormat='📅 Начало: {0:dd.MM.yyyy}'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                    <Label Text="{Binding EndDate, StringFormat='📅 Окончание: {0:dd.MM.yyyy}'}"
+                                           FontSize="14" 
+                                           TextColor="#333"/>
+
+                                    <Label Text="{Binding Price, StringFormat='💰 Цена: {0:N2} ₽'}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#4CAF50"/>
+
+                                    <Button Text="Редактировать"
+                                            Clicked="OnEditTourClicked"
+                                            CommandParameter="{Binding .}"
+                                            BackgroundColor="#2196F3"
+                                            TextColor="White"
+                                            CornerRadius="5"
+                                            Margin="0,5,0,0"/>
+                                </VerticalStackLayout>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

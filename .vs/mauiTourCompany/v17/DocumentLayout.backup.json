@@ -1,0 +1,429 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\employeepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\employeepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\employeepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\employeepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\converters\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:converters\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\edittourpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\edittourpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\edittourpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\edittourpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\createtourpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\createtourpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\createtourpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\createtourpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\purchasepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\purchasepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\purchasepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\purchasepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\models\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:models\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|d:\\keys and documents\\labs\\4 course\\mauitourcompany\\models\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FE91DA7-146A-4D83-A035-F74DA00CE0A8}|mauiTourCompany.csproj|solutionrelative:models\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T20:00:03.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EditTourPage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EditTourPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\EditTourPage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EditTourPage.xaml.cs",
+              "RelativeToolTip": "Pages\\EditTourPage.xaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:59:50.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\RegisterPage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "Pages\\RegisterPage.xaml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwEgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:50:01.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "Services\\DatabaseService.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "Services\\DatabaseService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:46:41.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:00:09.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeePage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EmployeePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\EmployeePage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EmployeePage.xaml.cs",
+              "RelativeToolTip": "Pages\\EmployeePage.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwDcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:20:02.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "Pages\\LoginPage.xaml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwDgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:49:00.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AdminPage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAUwNkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:57:02.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\RegisterPage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "Pages\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:23:18.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ClientPage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\ClientPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ClientPage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwB4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:52:08.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:00:15.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeePage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EmployeePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EmployeePage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EmployeePage.xaml",
+              "RelativeToolTip": "Pages\\EmployeePage.xaml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowGUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T20:19:00.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InverseBoolConverter.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Converters\\InverseBoolConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\InverseBoolConverter.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Converters\\InverseBoolConverter.cs",
+              "RelativeToolTip": "Converters\\InverseBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:00:44.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditTourPage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EditTourPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditTourPage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\EditTourPage.xaml",
+              "RelativeToolTip": "Pages\\EditTourPage.xaml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwFIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:59:39.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateTourPage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\CreateTourPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateTourPage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\CreateTourPage.xaml.cs",
+              "RelativeToolTip": "Pages\\CreateTourPage.xaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:59:17.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateTourPage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\CreateTourPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CreateTourPage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\CreateTourPage.xaml",
+              "RelativeToolTip": "Pages\\CreateTourPage.xaml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwEoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:58:55.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\AdminPage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "Pages\\AdminPage.xaml",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAAAAwBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:54:49.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PurchasePage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\PurchasePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\PurchasePage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\PurchasePage.xaml.cs",
+              "RelativeToolTip": "Pages\\PurchasePage.xaml.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:53:34.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PurchasePage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\PurchasePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\PurchasePage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\PurchasePage.xaml",
+              "RelativeToolTip": "Pages\\PurchasePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:53:18.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ClientPage.xaml",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\ClientPage.xaml",
+              "RelativeToolTip": "Pages\\ClientPage.xaml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAiwMAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:51:40.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:49:11.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Log.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\Log.cs",
+              "RelativeDocumentMoniker": "Models\\Log.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\Log.cs",
+              "RelativeToolTip": "Models\\Log.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:45:48.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:45:40.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Tour.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\Tour.cs",
+              "RelativeDocumentMoniker": "Models\\Tour.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\Tour.cs",
+              "RelativeToolTip": "Models\\Tour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:45:28.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\Keys And Documents\\Labs\\4 Course\\mauiTourCompany\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:44:47.457Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

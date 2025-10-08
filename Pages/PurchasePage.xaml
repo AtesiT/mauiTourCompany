@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mauiTourCompany.Pages.PurchasePage"
+             Title="Оформление заказа">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- Информация о туре -->
+            <Frame BackgroundColor="White" CornerRadius="10" HasShadow="True" Padding="20">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Информация о туре" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#2196F3"/>
+
+                    <Label x:Name="TourNameLabel" 
+                           FontSize="18" 
+                           FontAttributes="Bold"
+                           TextColor="#333"/>
+
+                    <Label x:Name="RouteLabel" FontSize="14" TextColor="#666"/>
+                    <Label x:Name="DurationLabel" FontSize="14" TextColor="#666"/>
+                    <Label x:Name="DatesLabel" FontSize="14" TextColor="#666"/>
+
+                    <Label x:Name="PriceLabel" 
+                           FontSize="22" 
+                           FontAttributes="Bold"
+                           TextColor="#4CAF50"
+                           Margin="0,10,0,0"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Форма оплаты -->
+            <Frame BackgroundColor="White" CornerRadius="10" HasShadow="True" Padding="20">
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Данные карты" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="#2196F3"/>
+
+                    <Label Text="Номер карты:" FontSize="14" TextColor="#333"/>
+                    <Entry x:Name="CardNumberEntry" 
+                           Placeholder="1234 5678 9012 3456"
+                           Keyboard="Numeric"
+                           MaxLength="19"
+                           BackgroundColor="#F0F0F0"
+                           TextColor="#333"
+                           TextChanged="OnCardNumberTextChanged"/>
+
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0" Spacing="5">
+                            <Label Text="Срок действия:" FontSize="14" TextColor="#333"/>
+                            <Entry x:Name="ExpiryEntry" 
+                                   Placeholder="MM/YY"
+                                   Keyboard="Numeric"
+                                   MaxLength="5"
+                                   BackgroundColor="#F0F0F0"
+                                   TextColor="#333"
+                                   TextChanged="OnExpiryTextChanged"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="5">
+                            <Label Text="CVV:" FontSize="14" TextColor="#333"/>
+                            <Entry x:Name="CvvEntry" 
+                                   Placeholder="123"
+                                   IsPassword="True"
+                                   Keyboard="Numeric"
+                                   MaxLength="3"
+                                   BackgroundColor="#F0F0F0"
+                                   TextColor="#333"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Label Text="Имя владельца карты:" FontSize="14" TextColor="#333"/>
+                    <Entry x:Name="CardHolderEntry" 
+                           Placeholder="IVAN IVANOV"
+                           BackgroundColor="#F0F0F0"
+                           TextColor="#333"/>
+
+                    <Button Text="Оплатить" 
+                            Clicked="OnPayClicked"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White"
+                            CornerRadius="5"
+                            HeightRequest="50"
+                            Margin="0,20,0,0"/>
+
+                    <Button Text="Отмена" 
+                            Clicked="OnCancelClicked"
+                            BackgroundColor="#757575"
+                            TextColor="White"
+                            CornerRadius="5"
+                            HeightRequest="50"/>
+
+                    <Label x:Name="ErrorLabel" 
+                           TextColor="Red" 
+                           IsVisible="False"
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

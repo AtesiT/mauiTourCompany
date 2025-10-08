@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mauiTourCompany.Pages.ClientPage"
+             Title="Личный кабинет клиента">
+
+    <Grid RowDefinitions="Auto,*" Padding="10">
+
+        <!-- Шапка -->
+        <Frame Grid.Row="0" BackgroundColor="#2196F3" CornerRadius="10" Padding="15" Margin="0,0,0,10">
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label x:Name="WelcomeLabel" 
+                           Text="Добро пожаловать!" 
+                           FontSize="18" 
+                           FontAttributes="Bold"
+                           TextColor="White"/>
+                    <Label x:Name="EmailLabel" 
+                           FontSize="14" 
+                           TextColor="White"
+                           Opacity="0.9"/>
+                </VerticalStackLayout>
+                <Button Grid.Column="1" 
+                        Text="Выход"
+                        Clicked="OnLogoutClicked"
+                        BackgroundColor="#F44336"
+                        TextColor="White"
+                        CornerRadius="5"
+                        WidthRequest="100"/>
+            </Grid>
+        </Frame>
+
+        <!-- Табы -->
+        <Grid Grid.Row="1" RowDefinitions="Auto,*">
+
+            <!-- Кнопки табов -->
+            <Grid Grid.Row="0" ColumnDefinitions="*,*" Margin="0,0,0,10">
+                <Button Grid.Column="0" 
+                        x:Name="AvailableToursButton"
+                        Text="Доступные туры"
+                        Clicked="OnShowAvailableToursClicked"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"
+                        CornerRadius="5"
+                        Margin="0,0,5,0"/>
+                <Button Grid.Column="1" 
+                        x:Name="MyToursButton"
+                        Text="Мои заказы"
+                        Clicked="OnShowMyToursClicked"
+                        BackgroundColor="#757575"
+                        TextColor="White"
+                        CornerRadius="5"
+                        Margin="5,0,0,0"/>
+            </Grid>
+
+            <!-- Контент -->
+            <Grid Grid.Row="1" x:Name="ContentGrid">
+
+                <!-- Список доступных туров -->
+                <CollectionView x:Name="ToursCollectionView" IsVisible="True">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="5" Padding="15" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                                <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="*,Auto">
+
+                                    <Label Grid.Row="0" Grid.ColumnSpan="2"
+                                           Text="{Binding TourName}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#2196F3"/>
+
+                                    <Label Grid.Row="1" Grid.ColumnSpan="2"
+                                           Text="{Binding Description}" 
+                                           FontSize="14" 
+                                           TextColor="#666"
+                                           Margin="0,5"/>
+
+                                    <Label Grid.Row="2" Grid.Column="0"
+                                           FontSize="14" 
+                                           TextColor="#333">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="📍 Маршрут: " FontAttributes="Bold"/>
+                                                <Span Text="{Binding Route}"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+
+                                    <Label Grid.Row="3" Grid.Column="0"
+                                           FontSize="14" 
+                                           TextColor="#333">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="⏱ Длительность: " FontAttributes="Bold"/>
+                                                <Span Text="{Binding DurationDays}"/>
+                                                <Span Text=" дней"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+
+                                    <Label Grid.Row="4" Grid.Column="0"
+                                           FontSize="14" 
+                                           TextColor="#333">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="📅 Начало: " FontAttributes="Bold"/>
+                                                <Span Text="{Binding StartDate, StringFormat='{0:dd.MM.yyyy}'}"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+
+                                    <Label Grid.Row="5" Grid.Column="0"
+                                           FontSize="14" 
+                                           TextColor="#333">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="📅 Окончание: " FontAttributes="Bold"/>
+                                                <Span Text="{Binding EndDate, StringFormat='{0:dd.MM.yyyy}'}"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+
+                                    <Label Grid.Row="6" Grid.Column="0"
+                                           Text="{Binding Price, StringFormat='💰 Цена: {0:N2} ₽'}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#4CAF50"
+                                           Margin="0,10,0,0"/>
+
+                                    <Button Grid.Row="6" Grid.Column="1"
+                                            Text="Купить"
+                                            Clicked="OnBuyTourClicked"
+                                            CommandParameter="{Binding .}"
+                                            BackgroundColor="#FF9800"
+                                            TextColor="White"
+                                            CornerRadius="5"
+                                            WidthRequest="100"
+                                            Margin="0,10,0,0"/>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <!-- Список моих заказов -->
+                <CollectionView x:Name="OrdersCollectionView" IsVisible="False">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="5" Padding="15" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                                <VerticalStackLayout Spacing="8">
+                                    <Label Text="{Binding TourName}" 
+                                           FontSize="18" 
+                                           FontAttributes="Bold"
+                                           TextColor="#2196F3"/>
+
+                                    <Label FontSize="14" TextColor="#333">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="📅 Дата заказа: " FontAttributes="Bold"/>
+                                                <Span Text="{Binding OrderDate, StringFormat='{0:dd.MM.yyyy HH:mm}'}"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+
+                                    <Label FontSize="14" TextColor="#333">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="💳 Карта: " FontAttributes="Bold"/>
+                                                <Span Text="**** "/>
+                                                <Span Text="{Binding CardNumber}"/>
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+
+                                    <Label Text="{Binding TotalPrice, StringFormat='💰 Сумма: {0:N2} ₽'}" 
+                                           FontSize="16" 
+                                           FontAttributes="Bold"
+                                           TextColor="#4CAF50"/>
+
+                                    <Label Text="{Binding Status}" 
+                                           FontSize="14" 
+                                           TextColor="#FF9800"
+                                           FontAttributes="Bold"/>
+                                </VerticalStackLayout>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+            </Grid>
+        </Grid>
+    </Grid>
+</ContentPage>
