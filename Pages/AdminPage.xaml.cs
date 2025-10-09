@@ -305,5 +305,9 @@ namespace mauiTourCompany.Pages
                 Navigation.RemovePage(this);
             }
         }
+        private async void OnShowSqlConsoleClicked(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new SqlConsolePage());
+        }
     }
 }

@@ -30,28 +30,39 @@
         </Frame>
 
         <!-- Меню -->
-        <Grid Grid.Row="1" ColumnDefinitions="*,*,*" ColumnSpacing="10" Margin="0,0,0,10">
+        <Grid Grid.Row="1" ColumnDefinitions="*,*,*,*" ColumnSpacing="10" Margin="0,0,0,10">
             <Button Grid.Column="0" 
-                    x:Name="LogsButton"
-                    Text="📋 Логи"
-                    Clicked="OnShowLogsClicked"
-                    BackgroundColor="#673AB7"
-                    TextColor="White"
-                    CornerRadius="5"/>
+            x:Name="LogsButton"
+            Text="📋 Логи"
+            Clicked="OnShowLogsClicked"
+            BackgroundColor="#673AB7"
+            TextColor="White"
+            CornerRadius="5"
+            FontSize="12"/>
             <Button Grid.Column="1" 
-                    x:Name="UsersButton"
-                    Text="👥 Пользователи"
-                    Clicked="OnShowUsersClicked"
-                    BackgroundColor="#757575"
-                    TextColor="White"
-                    CornerRadius="5"/>
+            x:Name="UsersButton"
+            Text="👥 Пользователи"
+            Clicked="OnShowUsersClicked"
+            BackgroundColor="#757575"
+            TextColor="White"
+            CornerRadius="5"
+            FontSize="12"/>
             <Button Grid.Column="2" 
-                    x:Name="ToursButton"
-                    Text="🌍 Туры"
-                    Clicked="OnShowToursClicked"
-                    BackgroundColor="#757575"
-                    TextColor="White"
-                    CornerRadius="5"/>
+            x:Name="ToursButton"
+            Text="🌍 Туры"
+            Clicked="OnShowToursClicked"
+            BackgroundColor="#757575"
+            TextColor="White"
+            CornerRadius="5"
+            FontSize="12"/>
+            <Button Grid.Column="3" 
+            x:Name="SqlButton"
+            Text="💻 SQL"
+            Clicked="OnShowSqlConsoleClicked"
+            BackgroundColor="#757575"
+            TextColor="White"
+            CornerRadius="5"
+            FontSize="12"/>
         </Grid>
 
         <!-- Контент -->

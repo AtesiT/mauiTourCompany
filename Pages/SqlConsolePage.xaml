@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mauiTourCompany.Pages.SqlConsolePage"
+             Title="SQL Консоль">
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto,2*" Padding="15" RowSpacing="15">
+
+        <!-- Шапка -->
+        <Frame Grid.Row="0" BackgroundColor="#673AB7" CornerRadius="10" Padding="15">
+            <Grid ColumnDefinitions="*,Auto">
+                <Label Grid.Column="0"
+                       Text="💻 SQL Консоль - Прямые запросы к базе данных" 
+                       FontSize="18" 
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       VerticalOptions="Center"/>
+                <Button Grid.Column="1" 
+                        Text="Назад"
+                        Clicked="OnBackClicked"
+                        BackgroundColor="#F44336"
+                        TextColor="White"
+                        CornerRadius="5"
+                        WidthRequest="100"/>
+            </Grid>
+        </Frame>
+
+        <!-- Поле ввода SQL запроса -->
+        <Label Grid.Row="1" 
+               Text="SQL Запрос:" 
+               FontSize="16" 
+               FontAttributes="Bold"
+               TextColor="#333"/>
+
+        <Frame Grid.Row="2" 
+               BackgroundColor="White" 
+               CornerRadius="10" 
+               HasShadow="True" 
+               Padding="10"
+               BorderColor="#673AB7">
+
+            <Editor x:Name="SqlQueryEditor" 
+                    Placeholder="Введите SQL запрос, например:&#x0a;SELECT * FROM Users;&#x0a;SELECT * FROM Tours WHERE IsActive = TRUE;"
+                    FontFamily="Courier New"
+                    FontSize="14"
+                    BackgroundColor="#FAFAFA"
+                    TextColor="#333"/>
+        </Frame>
+
+        <!-- Кнопки действий -->
+        <Grid Grid.Row="3" ColumnDefinitions="2*,*,*" ColumnSpacing="10">
+            <Button Grid.Column="0"
+                    Text="▶ ВЫПОЛНИТЬ ЗАПРОС"
+                    Clicked="OnExecuteQueryClicked"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="8"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    HeightRequest="60"/>
+
+            <Button Grid.Column="1"
+                    Text="🗑 Очистить"
+                    Clicked="OnClearClicked"
+                    BackgroundColor="#FF9800"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="60"/>
+
+            <Button Grid.Column="2"
+                    Text="📋 Примеры"
+                    Clicked="OnShowExamplesClicked"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="60"/>
+        </Grid>
+
+        <!-- Статус -->
+        <Label Grid.Row="4"
+               x:Name="StatusLabel" 
+               FontSize="14" 
+               TextColor="#666"
+               FontAttributes="Bold"
+               IsVisible="False"
+               Margin="0,5,0,0"/>
+
+        <!-- Результат -->
+        <Frame Grid.Row="5" 
+               BackgroundColor="White" 
+               CornerRadius="10" 
+               HasShadow="True" 
+               Padding="15"
+               BorderColor="#E0E0E0">
+            <Grid RowDefinitions="Auto,*,Auto">
+
+                <Label Grid.Row="0"
+                       Text="📊 Результат выполнения:" 
+                       FontSize="16" 
+                       FontAttributes="Bold"
+                       TextColor="#333"
+                       Margin="0,0,0,10"/>
+
+                <ScrollView Grid.Row="1">
+                    <Editor x:Name="ResultEditor" 
+                            IsReadOnly="True"
+                            FontFamily="Courier New"
+                            FontSize="13"
+                            BackgroundColor="#F8F8F8"
+                            TextColor="#333"
+                            MinimumHeightRequest="250"/>
+                </ScrollView>
+
+                <Label Grid.Row="2"
+                       x:Name="RowCountLabel" 
+                       FontSize="14" 
+                       TextColor="#4CAF50"
+                       FontAttributes="Bold"
+                       IsVisible="False"
+                       Margin="0,10,0,0"/>
+            </Grid>
+        </Frame>
+
+    </Grid>
+</ContentPage>

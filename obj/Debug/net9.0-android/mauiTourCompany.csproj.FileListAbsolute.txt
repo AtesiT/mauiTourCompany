@@ -955,3 +955,4 @@ D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-android\sta
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-android\stamp\_GenerateJavaStubs.stamp
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-android\stamp\_GeneratePackageManagerJava.stamp
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-android\stamp\_ResolveLibraryProjectImports.stamp
+D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-android\mauiTourCompany.sourcelink.json

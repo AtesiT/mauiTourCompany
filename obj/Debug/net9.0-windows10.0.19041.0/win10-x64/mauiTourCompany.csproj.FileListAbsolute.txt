@@ -533,3 +533,4 @@ D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-windows10.0
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt.intermediate
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\MultipleQualifiersPerDimensionFound.txt
+D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\mauiTourCompany.sourcelink.json

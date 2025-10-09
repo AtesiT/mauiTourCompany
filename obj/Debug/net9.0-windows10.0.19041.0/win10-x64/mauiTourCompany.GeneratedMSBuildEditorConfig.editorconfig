@@ -93,6 +93,12 @@ build_metadata.AdditionalFiles.ManifestResourceName = mauiTourCompany.Pages.Regi
 build_metadata.AdditionalFiles.TargetPath = Pages\RegisterPage.xaml
 build_metadata.AdditionalFiles.RelativePath = Pages\RegisterPage.xaml
 
+[D:/Keys And Documents/Labs/4 Course/mauiTourCompany/Pages/SqlConsolePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = mauiTourCompany.Pages.SqlConsolePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\SqlConsolePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\SqlConsolePage.xaml
+
 [D:/Keys And Documents/Labs/4 Course/mauiTourCompany/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = mauiTourCompany.Resources.Styles.Colors.xaml

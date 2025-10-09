@@ -319,3 +319,4 @@ D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-ios\iossimu
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-ios\iossimulator-x64\mauiTour.14327041.Up2Date
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-ios\iossimulator-x64\mauiTourCompany.genruntimeconfig.cache
 D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-ios\iossimulator-x64\ref\mauiTourCompany.dll
+D:\Keys And Documents\Labs\4 Course\mauiTourCompany\obj\Debug\net9.0-ios\iossimulator-x64\mauiTourCompany.sourcelink.json

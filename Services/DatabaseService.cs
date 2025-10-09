@@ -1,6 +1,7 @@
 ﻿using mauiTourCompany.Models;
 using MySql.Data.MySqlClient;
 using System.Data;
+using System.Text;
 
 namespace mauiTourCompany.Services
 {
@@ -555,6 +556,93 @@ namespace mauiTourCompany.Services
                 CreatedBy = reader.GetInt32(reader.GetOrdinal("CreatedBy")),
                 CreatedAt = reader.GetDateTime(reader.GetOrdinal("CreatedAt"))
             };
+        }
+        public class QueryResult
+        {
+            public bool IsSuccess { get; set; }
+            public string Message { get; set; }
+            public int RowsAffected { get; set; }
+        }
+
+        public async Task<QueryResult> ExecuteCustomQuery(string query)
+        {
+            try
+            {
+                using var connection = GetConnection();
+                await connection.OpenAsync();
+
+                // Определяем тип запроса
+                string queryUpper = query.Trim().ToUpper();
+                bool isSelect = queryUpper.StartsWith("SELECT") || queryUpper.StartsWith("SHOW") || queryUpper.StartsWith("DESCRIBE");
+
+                if (isSelect)
+                {
+                    // SELECT запросы - возвращаем данные
+                    using var cmd = new MySqlCommand(query, connection);
+                    using var reader = await cmd.ExecuteReaderAsync();
+
+                    var result = new StringBuilder();
+
+                    // Заголовки столбцов
+                    for (int i = 0; i < reader.FieldCount; i++)
+                    {
+                        result.Append(reader.GetName(i).PadRight(20));
+                        if (i < reader.FieldCount - 1) result.Append(" | ");
+                    }
+                    result.AppendLine();
+                    result.AppendLine(new string('-', reader.FieldCount * 23));
+
+                    // Данные
+                    int rowCount = 0;
+                    while (await reader.ReadAsync())
+                    {
+                        for (int i = 0; i < reader.FieldCount; i++)
+                        {
+                            string value = reader.IsDBNull(i) ? "NULL" : reader.GetValue(i).ToString();
+                            if (value.Length > 20) value = value.Substring(0, 17) + "...";
+                            result.Append(value.PadRight(20));
+                            if (i < reader.FieldCount - 1) result.Append(" | ");
+                        }
+                        result.AppendLine();
+                        rowCount++;
+                    }
+
+                    result.AppendLine();
+                    result.AppendLine($"Всего строк: {rowCount}");
+
+                    return new QueryResult
+                    {
+                        IsSuccess = true,
+                        Message = result.ToString(),
+                        RowsAffected = rowCount
+                    };
+                }
+                else
+                {
+                    // INSERT, UPDATE, DELETE запросы
+                    using var cmd = new MySqlCommand(query, connection);
+                    int affectedRows = await cmd.ExecuteNonQueryAsync();
+
+                    // Логируем действие
+                    await LogAction(App.CurrentUser?.UserId, "SQL Консоль", $"Выполнен запрос: {query.Substring(0, Math.Min(100, query.Length))}...");
+
+                    return new QueryResult
+                    {
+                        IsSuccess = true,
+                        Message = $"Запрос выполнен успешно!\n\nЗатронуто строк: {affectedRows}\n\nВремя: {DateTime.Now:HH:mm:ss}",
+                        RowsAffected = affectedRows
+                    };
+                }
+            }
+            catch (Exception ex)
+            {
+                return new QueryResult
+                {
+                    IsSuccess = false,
+                    Message = $"ОШИБКА:\n\n{ex.Message}\n\nЗапрос:\n{query}",
+                    RowsAffected = 0
+                };
+            }
         }
     }
 }
