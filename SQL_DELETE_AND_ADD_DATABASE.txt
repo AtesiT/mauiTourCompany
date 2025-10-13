@@ -1,0 +1,6 @@
+-- Удаление БД если существует
+DROP DATABASE IF EXISTS TourCompany;
+
+-- Создание базы данных
+CREATE DATABASE TourCompany 
+CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;

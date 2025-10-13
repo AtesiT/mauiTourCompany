@@ -1,0 +1,13 @@
+USE TourCompany;
+
+-- Вставка ролей
+INSERT INTO Roles (RoleName) VALUES 
+('Admin'), 
+('Employee'), 
+('Client');
+
+-- Вставка трех пользователей (Администратор, Сотрудник, Клиент)
+INSERT INTO Users (Email, PasswordHash, FullName, Phone, RoleId) VALUES 
+('admin@tour.com', 'admin123', 'Администратор', '+7 (999) 999-99-99', 1),
+('employee@tour.com', 'emp123', 'Сотрудник', '+7 (911) 111-11-11', 2),
+('client@mail.com', 'client123', 'Клиент', '+7 (933) 333-33-33', 3);

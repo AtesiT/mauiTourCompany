@@ -1,0 +1,69 @@
+USE TourCompany;
+
+-- Таблица ролей
+CREATE TABLE Roles (
+    RoleId INT PRIMARY KEY AUTO_INCREMENT,
+    RoleName VARCHAR(50) NOT NULL UNIQUE
+) ENGINE=InnoDB;
+
+-- Таблица пользователей
+CREATE TABLE Users (
+    UserId INT PRIMARY KEY AUTO_INCREMENT,
+    Email VARCHAR(255) NOT NULL UNIQUE,
+    PasswordHash VARCHAR(255) NOT NULL,
+    FullName VARCHAR(255) NOT NULL,
+    Phone VARCHAR(20),
+    RoleId INT NOT NULL,
+    IsBlocked BOOLEAN DEFAULT FALSE,
+    CreatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (RoleId) REFERENCES Roles(RoleId),
+    INDEX idx_email (Email),
+    INDEX idx_role (RoleId)
+) ENGINE=InnoDB;
+
+-- Таблица туров
+CREATE TABLE Tours (
+    TourId INT PRIMARY KEY AUTO_INCREMENT,
+    TourName VARCHAR(255) NOT NULL,
+    Description TEXT,
+    Route TEXT NOT NULL,
+    DurationDays INT NOT NULL,
+    Price DECIMAL(10,2) NOT NULL,
+    StartDate DATE NOT NULL,
+    EndDate DATE NOT NULL,
+    IsActive BOOLEAN DEFAULT TRUE,
+    IsArchived BOOLEAN DEFAULT FALSE,
+    CreatedBy INT NOT NULL,
+    CreatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (CreatedBy) REFERENCES Users(UserId),
+    INDEX idx_active (IsActive, IsArchived),
+    INDEX idx_dates (StartDate, EndDate)
+) ENGINE=InnoDB;
+
+-- Таблица заказов
+CREATE TABLE Orders (
+    OrderId INT PRIMARY KEY AUTO_INCREMENT,
+    UserId INT NOT NULL,
+    TourId INT NOT NULL,
+    OrderDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CardNumber VARCHAR(4) NOT NULL,
+    TotalPrice DECIMAL(10,2) NOT NULL,
+    Status ENUM('Pending', 'Confirmed', 'Cancelled') DEFAULT 'Confirmed',
+    FOREIGN KEY (UserId) REFERENCES Users(UserId),
+    FOREIGN KEY (TourId) REFERENCES Tours(TourId),
+    INDEX idx_user (UserId),
+    INDEX idx_tour (TourId),
+    INDEX idx_date (OrderDate)
+) ENGINE=InnoDB;
+
+-- Таблица логов
+CREATE TABLE Logs (
+    LogId INT PRIMARY KEY AUTO_INCREMENT,
+    UserId INT,
+    Action VARCHAR(255) NOT NULL,
+    Details TEXT,
+    LogDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (UserId) REFERENCES Users(UserId),
+    INDEX idx_date (LogDate),
+    INDEX idx_user (UserId)
+) ENGINE=InnoDB;

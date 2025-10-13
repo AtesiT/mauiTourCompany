@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mauiTourCompany")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+a58d22b9a01178133250452b1062dea26ec47537")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+badb85be36ec5a0592a45ca1c29e0b1736ae2986")]
 [assembly: System.Reflection.AssemblyProductAttribute("mauiTourCompany")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mauiTourCompany")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
